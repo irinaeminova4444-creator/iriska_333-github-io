@@ -1,1 +1,6 @@
-# iriska_333-github-io
+myplans.ru
+A
+A
+A
+A
+CNAME
